@@ -1,0 +1,61 @@
+# Claude PM Skills
+
+*[English version](README.md)*
+
+Des skills qui font faire à Claude du travail de chef de projet et de product
+manager : auditer une idée avant que quiconque la construise, transformer un
+transcript en backlog, tenir la checklist d'un projet, rédiger un compte rendu
+sur lequel on agit vraiment.
+
+Elles viennent d'une pratique réelle, donc elles ont des opinions. C'est le
+but : une skill qui refuse de prendre position produit du texte que personne
+ne lit.
+
+🔴 **Elles sont écrites pour fonctionner chez n'importe qui.** Quand une skill
+a besoin de connaître votre organisation, votre produit ou votre client, elle
+vous le demande au moment où elle se déclenche. Aucune ne transporte le
+contexte de quelqu'un d'autre, aucune ne présuppose votre secteur.
+
+## Les skills
+
+| Skill | Ce qu'elle fait | Se déclenche sur |
+|---|---|---|
+| **[`product-idea-audit`](skills/product-idea-audit/)** | Confronte une idée produit au marché réel, puis l'élargit. Sept angles auxquels l'idée doit survivre, six mouvements créatifs, et un verdict qui a le droit d'être « on arrête » | *« est-ce une bonne idée »*, *« est-ce qu'on construit ça »*, *« démonte-moi cette idée »*, comparer plusieurs idées avant de trancher |
+
+D'autres arrivent : un scanner de backlog, une checklist de projet, un suivi
+d'actions, une veille hebdomadaire, et des comptes rendus de réunion.
+
+## Installer une skill
+
+**Claude Code**, pour vous, partout :
+
+```bash
+git clone https://github.com/romain-nicod/claude-pm-skills.git
+cp -R claude-pm-skills/skills/product-idea-audit ~/.claude/skills/
+```
+
+**Claude Code**, pour un dépôt, afin que tous ceux qui y travaillent aient la
+même skill sans rien installer :
+
+```bash
+cp -R claude-pm-skills/skills/product-idea-audit .claude/skills/
+```
+
+**claude.ai** : compressez le dossier de la skill et déposez-le dans les
+Paramètres, section Capacités.
+
+Une skill ne s'exécute que depuis un dossier `skills/` que Claude lit. Copier
+le `SKILL.md` seul laisse son dossier `references/` derrière, et la skill
+tournera silencieusement à moitié de sa puissance.
+
+## Ce que contient une skill
+
+`SKILL.md` porte la méthode et l'en-tête qui dit à Claude quand se déclencher.
+`references/` porte ce dont la méthode a besoin sans qu'il soit utile de le
+charger à chaque exécution : les jeux de questions complets, les gabarits de
+briefing, le détail. Claude va les lire quand le déroulé le lui dit.
+
+## Licence
+
+[CC BY 4.0](LICENSE). Réutilisez, adaptez, vendez ce que vous en tirez. Gardez
+le crédit visible, comme l'explique [`NOTICE`](NOTICE).

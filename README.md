@@ -1,0 +1,59 @@
+# Claude PM Skills
+
+*[Version française](README.fr.md)*
+
+Skills that make Claude do project and product management work: auditing an
+idea before anyone builds it, turning a transcript into a backlog, keeping a
+project's checklist honest, writing minutes people actually act on.
+
+They come from a working practice, so they carry opinions. That is the point:
+a skill that refuses to take a position produces text nobody reads.
+
+🔴 **They are written to work for anyone.** Where a skill needs to know about
+your organisation, your product or your client, it asks you at the moment it
+runs. None of them carries someone else's context, and none of them assumes
+your industry.
+
+## The skills
+
+| Skill | What it does | Fires on |
+|---|---|---|
+| **[`product-idea-audit`](skills/product-idea-audit/)** | Stress-tests a product idea against the real market, then expands it. Seven lenses that the idea has to survive, six creative moves, and a verdict that is allowed to be "kill" | *"is this a good idea"*, *"should we build this"*, *"poke holes in this"*, comparing several ideas before committing |
+
+More are on their way: a backlog scanner, a project checklist, an action
+tracker, a weekly watch, and meeting minutes.
+
+## Installing one
+
+**Claude Code**, for yourself everywhere:
+
+```bash
+git clone https://github.com/romain-nicod/claude-pm-skills.git
+cp -R claude-pm-skills/skills/product-idea-audit ~/.claude/skills/
+```
+
+**Claude Code**, for one repository, so that everyone working in it gets the
+same skill with no setup:
+
+```bash
+cp -R claude-pm-skills/skills/product-idea-audit .claude/skills/
+```
+
+**claude.ai**: zip the skill's folder and upload it in Settings, under
+Capabilities.
+
+A skill only runs from a `skills/` directory Claude reads. Copying the
+`SKILL.md` on its own leaves its `references/` behind, and the skill will
+quietly work at half strength.
+
+## What is in a skill
+
+`SKILL.md` carries the method and the front matter that tells Claude when to
+fire. `references/` carries what the method needs but should not be loaded on
+every run: full question sets, briefing templates, worked detail. Claude reads
+those when the workflow tells it to.
+
+## Licence
+
+[CC BY 4.0](LICENSE). Reuse it, adapt it, sell what you build with it. Keep
+the credit visible, as [`NOTICE`](NOTICE) explains.
