@@ -22,8 +22,7 @@ your industry.
 | **[`backlog-scanner`](skills/backlog-scanner/)** | Turns a transcript into backlog candidates written as user stories, and routes everything that is really a bug, a task or a document to where it belongs instead | *"backlog scan"*, *"extract backlog items"*, handing over a meeting transcript |
 | **[`weekly-watch`](skills/weekly-watch/)** | Produces a weekly market briefing where every item is verified against a primary source and says what it changes for the reader's roadmap | *"run the watch"*, *"what happened this week in X"*, a standing weekly briefing |
 | **[`action-tracker`](skills/action-tracker/)** | Pulls out of a conversation everything the user committed to, including what they promised inside a document they wrote, and flags every field nobody stated rather than guessing it | *"my actions"*, *"what did I commit to"*, *"my todo from this chat"* |
-
-Meeting minutes are on their way.
+| **[`meeting-minutes`](skills/meeting-minutes/)** | Turns a transcript into minutes that survive the room: decisions kept apart from the actions that execute them, settled limitations kept out of the risk table, and a pass that catches the product name nobody actually said | *"write up this meeting"*, *"minutes"*, handing over a recording transcript |
 
 ## Installing one
 

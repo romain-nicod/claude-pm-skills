@@ -24,8 +24,7 @@ contexte de quelqu'un d'autre, aucune ne présuppose votre secteur.
 | **[`backlog-scanner`](skills/backlog-scanner/)** | Transforme un transcript en candidats de backlog rédigés en user stories, et oriente vers leur vraie destination tout ce qui est en réalité un bug, une tâche ou un document | *« scan du backlog »*, *« extrais les items »*, la remise d'un compte rendu de réunion |
 | **[`weekly-watch`](skills/weekly-watch/)** | Produit une veille hebdomadaire où chaque item est vérifié sur une source primaire et dit ce qu'il change pour la feuille de route du lecteur | *« lance la veille »*, *« que s'est-il passé cette semaine sur X »*, une veille récurrente |
 | **[`action-tracker`](skills/action-tracker/)** | Extrait d'une conversation tout ce que l'utilisateur s'est engagé à faire, y compris ce qu'il a promis dans un document qu'il a écrit, et marque en rouge chaque champ que personne n'a énoncé au lieu de le deviner | *« mes actions »*, *« qu'est-ce que je me suis engagé à faire »*, *« ma todo de ce chat »* |
-
-Les comptes rendus de réunion arrivent.
+| **[`meeting-minutes`](skills/meeting-minutes/)** | Transforme un transcript en compte rendu qui tient devant ceux qui étaient dans la salle : les décisions séparées des actions qui les exécutent, les limites acceptées tenues hors du tableau des risques, et une passe qui rattrape le nom de produit que personne n'a prononcé | *« rédige ce compte rendu »*, *« minutes »*, la remise d'un transcript |
 
 ## Installer une skill
 
