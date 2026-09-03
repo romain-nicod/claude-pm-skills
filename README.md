@@ -21,9 +21,9 @@ your industry.
 | **[`product-idea-audit`](skills/product-idea-audit/)** | Stress-tests a product idea against the real market, then expands it. Seven lenses that the idea has to survive, six creative moves, and a verdict that is allowed to be "kill" | *"is this a good idea"*, *"should we build this"*, *"poke holes in this"*, comparing several ideas before committing |
 | **[`backlog-scanner`](skills/backlog-scanner/)** | Turns a transcript into backlog candidates written as user stories, and routes everything that is really a bug, a task or a document to where it belongs instead | *"backlog scan"*, *"extract backlog items"*, handing over a meeting transcript |
 | **[`weekly-watch`](skills/weekly-watch/)** | Produces a weekly market briefing where every item is verified against a primary source and says what it changes for the reader's roadmap | *"run the watch"*, *"what happened this week in X"*, a standing weekly briefing |
+| **[`action-tracker`](skills/action-tracker/)** | Pulls out of a conversation everything the user committed to, including what they promised inside a document they wrote, and flags every field nobody stated rather than guessing it | *"my actions"*, *"what did I commit to"*, *"my todo from this chat"* |
 
-More are on their way: a project checklist, an action tracker, and meeting
-minutes.
+Meeting minutes are on their way.
 
 ## Installing one
 
