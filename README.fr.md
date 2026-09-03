@@ -21,9 +21,11 @@ contexte de quelqu'un d'autre, aucune ne présuppose votre secteur.
 | Skill | Ce qu'elle fait | Se déclenche sur |
 |---|---|---|
 | **[`product-idea-audit`](skills/product-idea-audit/)** | Confronte une idée produit au marché réel, puis l'élargit. Sept angles auxquels l'idée doit survivre, six mouvements créatifs, et un verdict qui a le droit d'être « on arrête » | *« est-ce une bonne idée »*, *« est-ce qu'on construit ça »*, *« démonte-moi cette idée »*, comparer plusieurs idées avant de trancher |
+| **[`backlog-scanner`](skills/backlog-scanner/)** | Transforme un transcript en candidats de backlog rédigés en user stories, et oriente vers leur vraie destination tout ce qui est en réalité un bug, une tâche ou un document | *« scan du backlog »*, *« extrais les items »*, la remise d'un compte rendu de réunion |
+| **[`weekly-watch`](skills/weekly-watch/)** | Produit une veille hebdomadaire où chaque item est vérifié sur une source primaire et dit ce qu'il change pour la feuille de route du lecteur | *« lance la veille »*, *« que s'est-il passé cette semaine sur X »*, une veille récurrente |
 
-D'autres arrivent : un scanner de backlog, une checklist de projet, un suivi
-d'actions, une veille hebdomadaire, et des comptes rendus de réunion.
+D'autres arrivent : une checklist de projet, un suivi d'actions, et des
+comptes rendus de réunion.
 
 ## Installer une skill
 
