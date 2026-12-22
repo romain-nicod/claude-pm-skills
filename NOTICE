@@ -1,19 +1,47 @@
 Claude PM Skills
 Copyright (c) 2026 Romain Nicod
 
-This work is licensed under the Creative Commons Attribution 4.0
-International License. The full text is in LICENSE, and a summary is at
-https://creativecommons.org/licenses/by/4.0/
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0). The legal code is in LICENSE, and a
+summary is at https://creativecommons.org/licenses/by-sa/4.0/
 
-You are free to share and adapt this material, including commercially,
-provided you give credit. Credit is satisfied by keeping a line such as:
+WHAT THE LICENCES PROTECT
+-------------------------
+Reciprocity: whoever shares an adapted version of this work shares it on the
+same terms (CC BY-SA 4.0), with credit to the original.
 
-  Based on Claude PM Skills by Romain Nicod (https://github.com/romain-nicod/claude-pm-skills),
-  licensed under CC BY 4.0.
+WHAT THEY DO NOT PROTECT
+------------------------
+Reading by an AI. A licence does not stop a model from reading public text,
+and nothing here pretends otherwise.
 
-Keep it where a reader will see it: in the README of the work that
-reuses this one, or in the skill file itself. A credit buried in a
-commit message does not satisfy the licence.
+PUBLICATION
+-----------
+The work is shared by stages, through the stage gates: a part is published
+when its gate is passed, not before. Visibility never changes the licence.
 
-If you modify a skill, say so, so that nobody attributes your changes to
+CREDIT
+------
+The licence asks for credit. It is satisfied by keeping a line such as:
+
+  Based on Claude PM Skills by Romain Nicod
+  (https://github.com/romain-nicod/claude-pm-skills), licensed under CC BY-SA 4.0.
+
+Keep it where a reader will see it: in the README of the work that reuses
+this one, or in the file itself. A credit buried in a commit message does
+not satisfy the licence.
+
+If you modify this work, say so, so that nobody attributes your changes to
 the original.
+
+EARLIER VERSIONS
+----------------
+Until now this repository was licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). The last commit of the
+default branch under that licence is 7196b194fdb4edc892f366abbd7b07d6045aec2b. Every version up to
+and including that commit stays under CC BY 4.0 as released. The new terms
+(CC BY-SA 4.0) start at the commit that changes them.
+
+THIRD-PARTY MATERIAL
+--------------------
+None is reproduced here; anything cited is linked.
