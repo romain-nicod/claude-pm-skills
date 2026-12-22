@@ -58,5 +58,7 @@ briefing, le détail. Claude va les lire quand le déroulé le lui dit.
 
 ## Licence
 
-[CC BY 4.0](LICENSE). Réutilisez, adaptez, vendez ce que vous en tirez. Gardez
-le crédit visible, comme l'explique [`NOTICE`](NOTICE).
+[CC BY-SA 4.0](LICENSE). Réutilisez, adaptez, vendez ce que vous en tirez, et
+partagez ce que vous adaptez aux mêmes conditions. Gardez le crédit visible,
+comme l'explique [`NOTICE`](NOTICE). Les versions antérieures gardent la
+licence sous laquelle elles ont été publiées ; `NOTICE` dit lesquelles.
